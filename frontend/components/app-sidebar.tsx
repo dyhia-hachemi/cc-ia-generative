@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Home, LogIn } from "lucide-react"
+import { Home, LogIn, Hash } from "lucide-react"
 import {
   Sidebar,
   SidebarContent,
@@ -13,6 +13,7 @@ import {
 
 const items = [
   { title: "Home", href: "/", icon: Home },
+  { title: "Compteur", href: "/counter", icon: Hash },
   { title: "Login", href: "/login", icon: LogIn },
 ]
 

@@ -1,10 +1,10 @@
+import { ChatPanel } from "@/components/chat-panel"
+
 export default function HomePage() {
   return (
-    <div>
+    <div className="space-y-4">
       <h1 className="text-2xl font-semibold">Home</h1>
-      <p className="mt-2 text-muted-foreground">
-        Bienvenue. Le chatbot CopilotKit sera ajouté ici.
-      </p>
+      <ChatPanel />
     </div>
   )
 }
